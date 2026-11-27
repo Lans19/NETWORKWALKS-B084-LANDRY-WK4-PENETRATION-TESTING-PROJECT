@@ -164,7 +164,7 @@ Burp Suite was used to intercept and analyze the patient-login request. Using th
 
 | Field | Value |
 |---|---|
-| Username | `admin'-- -` |
+| Username |<details><summary>Show</summary> `admin'-- -`</details> |
 | Password | `x` — any value |
 
 The `-- -` sequence comments out the remainder of the SQL `WHERE` clause, bypassing the password check entirely.
