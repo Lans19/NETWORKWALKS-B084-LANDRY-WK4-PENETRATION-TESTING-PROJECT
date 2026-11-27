@@ -1,5 +1,5 @@
 # 🛡️ NetworkWalks Cybersecurity Internship — Week 4  
-## 🎯 Penetration Testing Project: MediRosa General Hospital
+## 🎯 Penetration Testing Project: Medirozaa General Hospital
 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 ![Batch](https://img.shields.io/badge/Batch-B084-blue)
@@ -8,7 +8,7 @@
 
 This repository documents a **five-day, authorized black-box web application penetration test** completed as part of the **NetworkWalks Cybersecurity Internship, Batch B084**.
 
-The assessment targeted the MediRosa General Hospital web application and focused on reconnaissance, attack-surface discovery, authentication testing, SQL injection exploitation, encrypted PDF password recovery, and sensitive-data exposure analysis.
+The assessment targeted the Medirozaa General Hospital web application and focused on reconnaissance, attack-surface discovery, authentication testing, SQL injection exploitation, encrypted PDF password recovery, and sensitive-data exposure analysis.
 
 > ⚠️ **Ethical Use Disclaimer**  
 > This project was conducted in a controlled, authorized environment for educational purposes only. All testing was performed with explicit written authorization from NetworkWalks on behalf of the client. Do **not** use any techniques described here against systems without explicit written permission.
@@ -44,7 +44,7 @@ The assessment targeted the MediRosa General Hospital web application and focuse
 
 ## 🧠 Executive Summary
 
-The assessment identified several significant security weaknesses in the MediRosa General Hospital web application.
+The assessment identified several significant security weaknesses in the Medirozaa General Hospital web application.
 
 The most critical finding was an **SQL injection vulnerability in the patient login portal**, which allowed authentication bypass and unauthorized access to confidential patient laboratory reports. Three encrypted PDF reports were then downloaded and successfully decrypted after weak passwords were recovered.
 
@@ -290,7 +290,7 @@ Staff salaries, national ID numbers, and full shareholder details were obtained 
 
 A full professional penetration testing report was prepared, documenting all eight findings with severity ratings, proof of exploitation, and remediation recommendations.
 
-📄 **Download the full report:** `MediRosa_Hospital_Penetration_Testing_Report.pdf`
+📄 **Download the full report:** `Medirozaa_Hospital_Penetration_Testing_Report.pdf`
 
 ### 🔍 Findings Summary
 
